@@ -21,34 +21,34 @@
 <path d="M20 187H350" fill="none" stroke="#35515b"/>
 <rect x="20" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="31" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="42" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="53" y="175" width="7" height="12" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="42" y="175" width="7" height="12" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="53" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="64" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="75" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="86" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="97" y="171" width="7" height="16" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="86" y="171" width="7" height="16" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="97" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="108" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="119" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="130" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="141" y="175" width="7" height="12" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="152" y="171" width="7" height="16" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="163" y="183" width="7" height="4" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="174" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="185" y="167" width="7" height="20" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="196" y="163" width="7" height="24" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="130" y="175" width="7" height="12" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="141" y="171" width="7" height="16" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="152" y="183" width="7" height="4" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="163" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="174" y="167" width="7" height="20" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="185" y="163" width="7" height="24" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="196" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="207" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="218" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="229" y="183" width="7" height="4" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="240" y="171" width="7" height="16" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="218" y="183" width="7" height="4" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="229" y="171" width="7" height="16" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="240" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="251" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="262" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="273" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="284" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="295" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="306" y="175" width="7" height="12" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="317" y="147" width="7" height="40" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="328" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="339" y="183" width="7" height="4" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="295" y="175" width="7" height="12" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="306" y="147" width="7" height="40" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="317" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="328" y="183" width="7" height="4" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="339" y="185" width="7" height="2" fill="#74918f" shape-rendering="crispEdges"/>
 <text x="20" y="205" class="small">30 hari terakhir</text>
-<text x="349" y="205" class="small" text-anchor="end">2026-11-28</text>
+<text x="349" y="205" class="small" text-anchor="end">2026-11-29</text>
 </svg>
