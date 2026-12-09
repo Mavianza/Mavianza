@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="370" height="224" viewBox="0 0 370 224" role="img" aria-labelledby="title description">
 <title id="title">Bahasa repositori</title>
-<desc id="description">Jupyter Notebook 48,7%. Java 9,9%. HTML 9,9%. JavaScript 9,4%. Lainnya 22,1%</desc>
+<desc id="description">Jupyter Notebook 48,4%. HTML 9,9%. Java 9,8%. JavaScript 9,5%. Lainnya 22,5%</desc>
 <style>
   .heading { font: 700 22px system-ui, sans-serif; fill: #fbefd2; }
   .value { font: 700 21px ui-monospace, monospace; fill: #fbefd2; }
@@ -13,24 +13,24 @@
 <text x="20" y="58" class="small">Ukuran kode di repositori publik</text>
 <text x="20" y="86" class="row">Jupyter Notebook</text>
 <rect x="162" y="77" width="121" height="8" fill="#35515b"/>
-<rect x="162" y="77" width="58.966" height="8" fill="#92e1bb"/>
-<text x="349" y="86" class="row" text-anchor="end">48,7%</text>
-<text x="20" y="108" class="row">Java</text>
+<rect x="162" y="77" width="58.516" height="8" fill="#92e1bb"/>
+<text x="349" y="86" class="row" text-anchor="end">48,4%</text>
+<text x="20" y="108" class="row">HTML</text>
 <rect x="162" y="99" width="121" height="8" fill="#35515b"/>
-<rect x="162" y="99" width="11.986" height="8" fill="#92e1bb"/>
+<rect x="162" y="99" width="11.943" height="8" fill="#92e1bb"/>
 <text x="349" y="108" class="row" text-anchor="end">9,9%</text>
-<text x="20" y="130" class="row">HTML</text>
+<text x="20" y="130" class="row">Java</text>
 <rect x="162" y="121" width="121" height="8" fill="#35515b"/>
-<rect x="162" y="121" width="11.949" height="8" fill="#92e1bb"/>
-<text x="349" y="130" class="row" text-anchor="end">9,9%</text>
+<rect x="162" y="121" width="11.895" height="8" fill="#92e1bb"/>
+<text x="349" y="130" class="row" text-anchor="end">9,8%</text>
 <text x="20" y="152" class="row">JavaScript</text>
 <rect x="162" y="143" width="121" height="8" fill="#35515b"/>
-<rect x="162" y="143" width="11.336" height="8" fill="#92e1bb"/>
-<text x="349" y="152" class="row" text-anchor="end">9,4%</text>
+<rect x="162" y="143" width="11.450" height="8" fill="#92e1bb"/>
+<text x="349" y="152" class="row" text-anchor="end">9,5%</text>
 <text x="20" y="174" class="row">Lainnya</text>
 <rect x="162" y="165" width="121" height="8" fill="#35515b"/>
-<rect x="162" y="165" width="26.763" height="8" fill="#92e1bb"/>
-<text x="349" y="174" class="row" text-anchor="end">22,1%</text>
-<text x="20" y="205" class="small">61 repo dengan data bahasa</text>
-<text x="349" y="205" class="small" text-anchor="end">2026-12-08</text>
+<rect x="162" y="165" width="27.197" height="8" fill="#92e1bb"/>
+<text x="349" y="174" class="row" text-anchor="end">22,5%</text>
+<text x="20" y="205" class="small">62 repo dengan data bahasa</text>
+<text x="349" y="205" class="small" text-anchor="end">2026-12-09</text>
 </svg>
