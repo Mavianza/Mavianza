@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="370" height="224" viewBox="0 0 370 224" role="img" aria-labelledby="title description">
 <title id="title">Streak GitHub</title>
-<desc id="description">Streak aktif 55 hari. Rekor 55 hari. 318 kontribusi dalam 365 hari.</desc>
+<desc id="description">Streak aktif 55 hari. Rekor 55 hari. 320 kontribusi dalam 365 hari.</desc>
 <style>
   .heading { font: 700 22px system-ui, sans-serif; fill: #fbefd2; }
   .value { font: 700 21px ui-monospace, monospace; fill: #fbefd2; }
@@ -17,7 +17,7 @@
 <text x="349" y="89" class="value" text-anchor="end">55</text>
 <path d="M171 100H350" fill="none" stroke="#35515b"/>
 <text x="171" y="124" class="small">Kontribusi</text>
-<text x="349" y="124" class="value" text-anchor="end">318</text>
+<text x="349" y="124" class="value" text-anchor="end">320</text>
 <path d="M20 187H350" fill="none" stroke="#35515b"/>
 <rect x="20" y="183" width="7" height="4" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="31" y="175" width="7" height="12" fill="#92e1bb" shape-rendering="crispEdges"/>
@@ -48,7 +48,7 @@
 <rect x="306" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="317" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <rect x="328" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
-<rect x="339" y="183" width="7" height="4" fill="#92e1bb" shape-rendering="crispEdges"/>
+<rect x="339" y="179" width="7" height="8" fill="#92e1bb" shape-rendering="crispEdges"/>
 <text x="20" y="205" class="small">30 hari terakhir</text>
 <text x="349" y="205" class="small" text-anchor="end">2026-12-17</text>
 </svg>
